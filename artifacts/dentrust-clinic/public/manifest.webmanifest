@@ -1,0 +1,20 @@
+{
+  "name": "عيادات DenTrust التخصصية",
+  "short_name": "DenTrust",
+  "description": "رعاية مبنية على الثقة — بوابة المريض لعيادات DenTrust التخصصية.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F7FBFD",
+  "theme_color": "#03217B",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "DenTrust Specialty Clinics"
+description = "A responsive RTL progressive web app for DenTrust Specialty Clinics, helping patients discover specialties, book appointments, follow their queue, review open bills, and access their medical profile while giving clinic teams clear role-based portals."
+version = "1.0.0"
+id = "artifacts/dentrust-clinic"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 23000
+
+[services.development]
+run = "pnpm --filter @workspace/dentrust-clinic run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/dentrust-clinic", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/dentrust-clinic/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "23000"
+BASE_PATH = "/"

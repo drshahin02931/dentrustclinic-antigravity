@@ -1,0 +1,2 @@
+- [Supabase rollout](supabase-rollout.md) — keep the patient portal on local demo data until the user authorizes the Supabase connection.
+- [Portal route roles](portal-route-roles.md) — patient uses `/`, doctor `/doc`, secretary `/sec`, and admin `/admin`; keep portals isolated by role.
